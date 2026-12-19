@@ -17,7 +17,7 @@
 		{
 			"binding": "DB",
 			"database_name": "portfolio-db",
-			"database_id": "PASTE-YOUR-D1-DATABASE-ID-HERE"
+			"database_id": "b7baeab3-5d9f-4592-9902-09edf5961689"
 		},
 		{
 			"binding": "portfolio_db",
