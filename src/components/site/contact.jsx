@@ -24,7 +24,7 @@ function ContactForm() {
       });
     }
   };
-  const onSubmit = (e) => {
+  const onSubmit = async (e) => {
     e.preventDefault();
     const result = validateContact(values);
     if (!result.ok) {
@@ -35,12 +35,28 @@ function ContactForm() {
     }
     setErrors({});
     setStatus("sending");
-    const url = buildMailto(profile.email, result.values);
-    window.setTimeout(() => {
-      window.location.href = url;
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        // `website` is a honeypot field; real users leave it empty.
+        body: JSON.stringify({ ...result.values, website: formRef.current?.website?.value ?? "" }),
+      });
+      if (res.status === 422) {
+        const body = await res.json().catch(() => ({}));
+        setErrors(body.errors ?? {});
+        setStatus("idle");
+        return;
+      }
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
       setStatus("sent");
-    }, 700);
+    } catch {
+      // Server unreachable or failing: fall back to the visitor's email app.
+      window.location.href = buildMailto(profile.email, result.values);
+      setStatus("idle");
+    }
   };
+
   if (status === "sent") {
     return (
       <div
@@ -53,8 +69,8 @@ function ContactForm() {
         <div>
           <p className="font-serif text-5xl leading-none italic md:text-7xl">Almost there.</p>
           <p className="mt-6 max-w-md leading-relaxed text-muted-foreground">
-            Your email app has opened with the message written out — press send there and it's on
-            its way. If nothing opened, write to{" "}
+            Your message has been received and a confirmation is on its way to your inbox. If it
+            doesn't arrive, write to{" "}
             <a
               href={`mailto:${profile.email}`}
               className="text-foreground underline underline-offset-4"
@@ -107,6 +123,14 @@ function ContactForm() {
   );
   return (
     <form ref={formRef} onSubmit={onSubmit} noValidate className="space-y-10">
+      <input
+        type="text"
+        name="website"
+        tabIndex={-1}
+        autoComplete="off"
+        aria-hidden="true"
+        className="absolute -left-[9999px] h-0 w-0 opacity-0"
+      />
       {errorCount > 0 ? (
         <p role="alert" className="flex items-center gap-3 border border-signal px-4 py-3 text-sm">
           <span className="size-2 shrink-0 rounded-full bg-signal" aria-hidden="true" />
@@ -173,7 +197,7 @@ function ContactForm() {
 
       <Magnetic>
         <button type="submit" className="btn btn-solid" disabled={status === "sending"}>
-          {status === "sending" ? "Preparing…" : "Send message"}
+          {status === "sending" ? "Sending…" : "Send message"}
           <ArrowUpRight className="size-4" aria-hidden="true" />
         </button>
       </Magnetic>
