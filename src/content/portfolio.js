@@ -7,7 +7,7 @@ export const profile = {
   focus: "Frontend Development",
   // Shown as one line at the top of the opening section.
   specialisms: ["Frontend", "JavaScript", "PHP", "Automation"],
-  email: "dev.by.ankush@gmail.com",
+  email: "ankush.kumar1026@gmail.com",
   availability: "Available for new projects",
   intro:
     "Thoughtful interfaces. Purpose-built functionality. I develop React.js experiences, WordPress websites and custom PHP plugins — with clarity at the core.",

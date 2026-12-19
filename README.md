@@ -5,7 +5,7 @@
 I'm a software developer with an eye for the front end. React.js is where I craft interactive interfaces. WordPress and PHP are where I build custom websites and plugins. Workflow automation and API integrations round out my toolkit.
 
 🌐 **Portfolio:** [ankush-builds-and-beyond.lovable.app](https://ankush-builds-and-beyond.lovable.app/)
-✉️ **Email:** [dev.by.ankush@gmail.com](mailto:dev.by.ankush@gmail.com)
+✉️ **Email:** [ankush.kumar1026@gmail.com](mailto:ankush.kumar1026@gmail.com)
 💼 **LinkedIn:** [linkedin.com/in/ankushshingari](https://www.linkedin.com/in/ankushshingari)
 🐙 **GitHub:** [github.com/ankushshingari](https://github.com/ankushshingari)
 
@@ -60,6 +60,6 @@ Eleven tools, one connected practice.
 
 ## Let's build something worth remembering
 
-I'm open to new projects: websites, WordPress and plugin work, automation, or something else entirely. The portfolio has a contact form that prepares an email draft for you, or you can write to me directly at [dev.by.ankush@gmail.com](mailto:dev.by.ankush@gmail.com).
+I'm open to new projects: websites, WordPress and plugin work, automation, or something else entirely. The portfolio has a contact form that prepares an email draft for you, or you can write to me directly at [ankush.kumar1026@gmail.com](mailto:ankush.kumar1026@gmail.com).
 
 © 2026 Ankush Kumar
