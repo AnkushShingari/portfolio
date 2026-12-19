@@ -37,26 +37,6 @@ Eleven tools, one connected practice.
 
 ---
 
-## Selected Work
-
-### 01 · Slotwise — Booking plugin for WordPress
-A self-contained WordPress scheduling plugin with availability rules, an admin calendar and custom PHP functionality.
-`WordPress` `PHP` `Plugin Development`
-
-### 02 · Meridian — Editorial marketing site
-A content-led React.js site with reusable interface components, fluid typography and page transitions tuned to stay inside a strict performance budget.
-`React.js` `Tailwind CSS` `Custom Development`
-
-### 03 · Relay — Workflow automation hub
-Form submissions, record updates and notifications stitched into one observable pipeline, with retries for when a service blinks.
-`Workflow Automation` `API Integrations` `PHP` `JavaScript`
-
-### 04 · Gridline — Interface component kit
-An accessible set of primitives (buttons, fields, toggles), documented with live states and built entirely on design tokens.
-`React.js` `Tailwind CSS` `HTML` `CSS`
-
----
-
 ## Experience
 
 **Tech Arch Softwares Pvt. Ltd.** — Software Developer · 3 years
