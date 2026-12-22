@@ -4,7 +4,7 @@
 
 I'm a software developer with an eye for the front end. React.js is where I craft interactive interfaces. WordPress and PHP are where I build custom websites and plugins. Workflow automation and API integrations round out my toolkit.
 
-🌐 **Portfolio:** [portfolio-yyn.pages.dev](https://portfolio-ankushshingari.pages.dev)
+🌐 **Portfolio:** [portfolio-ankushshingari.pages.dev](https://portfolio-ankushshingari.pages.dev)
 ✉️ **Email:** [ankush.kumar1026@gmail.com](mailto:ankush.kumar1026@gmail.com)
 💼 **LinkedIn:** [linkedin.com/in/ankushshingari](https://www.linkedin.com/in/ankushshingari)
 🐙 **GitHub:** [github.com/ankushshingari](https://github.com/ankushshingari)
