@@ -9,7 +9,7 @@ I'm a software developer with an eye for the front end. React.js is where I craf
 💼 **LinkedIn:** [linkedin.com/in/ankushshingari](https://www.linkedin.com/in/ankushshingari)
 🐙 **GitHub:** [github.com/ankushshingari](https://github.com/ankushshingari)
 
-*Available for new projects.*
+*Available for new projects.* 
 
 ---
 
